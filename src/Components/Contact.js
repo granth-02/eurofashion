@@ -13,12 +13,13 @@ const Contact = () => {
             <FaCalendarAlt size={40} />
           </IconWrapper>
           <Title>Our Next Visit</Title>
-          <Text><strong>Switzerland</strong></Text>
+          <Text><strong>March, April 2027</strong></Text>
+          {/* <Text><strong>Switzerland</strong></Text>
           <Text><strong>From:</strong> 31st August, 2026</Text>
           <Text><strong>To:</strong> 10th September, 2026</Text>
           <Text><strong>Germany, Belgium, Luxembourg</strong> </Text>
           <Text><strong>From:</strong> 11th September, 2026</Text>
-          <Text><strong>To:</strong> 7th October, 2026</Text>
+          <Text><strong>To:</strong> 7th October, 2026</Text> */}
         </VisitCard>
 
         <Grid>
